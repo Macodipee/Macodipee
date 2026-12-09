@@ -2,7 +2,7 @@
 
 **`Desenvolvedor de Software`**
 
-Me chamo Matheus Carlos, tenho 20 anos e sou natural do Rio de Janeiro. Concluí o ensino médio no Colégio Halley, com o curso técnico em Tecnologia da Informação. Atualmente, estou cursando a graduação na Estácio e atuo como estagiário de Inteligência Artificial na [Provider IT](https://provider-it.com.br). Sou apaixonado por tecnologia e desenvolvo projetos em Java, Python, .NET e Node.js, com interfaces em React.js.
+Me chamo Matheus Carlos, tenho 20 anos e sou natural do Rio de Janeiro. Concluí o ensino médio no Colégio Halley, com o curso técnico em Tecnologia da Informação. Atualmente, estou cursando a graduação na Estácio e atuo como estagiário de desenvolvimento de software na [Provider IT](https://provider-it.com.br). Sou apaixonado por tecnologia e desenvolvo projetos em Java, Python, .NET e Node.js, com interfaces em React.js.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/matheus-carlos-massoleni-cordeiro-dias-pereira">
