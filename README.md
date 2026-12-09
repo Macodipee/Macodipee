@@ -2,7 +2,7 @@
 
 ## I'm Matcarzim
 
-💻 I’m a Software Engineer  
+💻 I’m a software developer 
 🏡 From Brazil  
 📚 Always learning and exploring new technologies  
 
